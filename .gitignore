@@ -1,0 +1,34 @@
+# Python and build artifacts
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
+
+# Local configuration and credentials
+.env
+*.env
+.env.*
+!.env.example
+*.local.toml
+*.pem
+*.key
+*.p12
+
+# Local models and data
+/checkpoints
+/voices
+/.dvc/
+/.dvcignore
+/*.dvc
+
+# Logs and recordings
+*.log
+*.webm
+*.wav
+!/fullduplex/voices/*.wav
+!/examples/source_audio/*.wav
+/examples/resulting_audio/

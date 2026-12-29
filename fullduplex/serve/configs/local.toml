@@ -1,0 +1,11 @@
+# vLLM loads the original weights and quantizes them to FP8 at startup.
+# Sized for one 80 GB H100 shared with the Talker.
+provider = "local"
+model = "Qwen/Qwen3-VL-30B-A3B-Instruct"
+quantization = "fp8"
+vision = true
+max_pixels = 786432
+port = 8077
+max_model_len = 32768
+gpu_memory_utilization = 0.6
+startup_timeout = 3600

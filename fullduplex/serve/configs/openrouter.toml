@@ -1,0 +1,6 @@
+provider = "openai"
+base_url = "https://openrouter.ai/api/v1"
+model = "qwen/qwen3-vl-30b-a3b-instruct"
+vision = true
+api_key_env = "OPENROUTER_API_KEY"
+# proxy_env = "THINKER_PROXY_URL"

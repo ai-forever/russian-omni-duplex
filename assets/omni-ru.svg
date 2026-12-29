@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="title">Омнимодальный ассистент с видеовходом и полнодуплексной речью</title><desc id="desc">Камера показывает афишу лекции. Время в кадре — 18:30. Пользователь просит напомнить за час, затем перебивает модель и меняет интервал на полчаса. Модель ставит напоминание на 18:00. Схематичный пример.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#021748"/><stop offset=".6" stop-color="#4836ad"/><stop offset="1" stop-color="#0bada8"/></linearGradient>
+<linearGradient id="planet" x1=".3" y1="0" x2=".68" y2="1"><stop stop-color="#fff7b1"/><stop offset=".4" stop-color="#ffad55"/><stop offset=".7" stop-color="#ff6b44"/><stop offset="1" stop-color="#c43e66"/></linearGradient>
+<clipPath id="disc"><circle cx="192" cy="339" r="88"/></clipPath>
+<clipPath id="poster"><rect x="46" y="133" width="292" height="414" rx="17"/></clipPath>
+</defs>
+<rect x="0" y="0" width="1600" height="720" rx="0" fill="#ffffff" />
+<g transform="translate(53 55) scale(.54)">
+<path d="M0 0H42C65 0 58 -39 87 -39S119 51 145 51S174 -38 192 -38S204 0 231 0H266" stroke="#00b1a9" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0H42C79 0 60 51 94 51S124 -39 155 -39S183 25 210 25S223 0 245 0H266" stroke="#6043f5" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M112 -13C121 11 126 51 145 51" stroke="#00b1a9" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="11" fill="#00b1a9"/>
+<circle cx="266" cy="0" r="11" fill="#6043f5"/>
+</g>
+<text x="222" y="49" fill="#021748" font-size="43" font-weight="800" text-anchor="start" letter-spacing="-0.95" >Омнимодальный ассистент</text>
+<text x="224" y="81" fill="#536480" font-size="23" font-weight="600" text-anchor="start" letter-spacing="0" >Полнодуплексная речь  ·  Видеопоток  ·  Вызов инструментов</text>
+<text x="1554" y="68" fill="#009f9b" font-size="33" font-weight="700" text-anchor="end" letter-spacing="-0.6" >RnD Wave Team</text>
+<path d="M46 99H1337C1368 99 1362 84 1382 84S1408 119 1426 119S1450 84 1466 84S1479 99 1498 99H1554" stroke="#00b1a9" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M46 109H1332C1352 109 1354 99 1366 99S1383 119 1398 119S1424 84 1440 84S1463 109 1480 109H1554" stroke="#6043f5" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<g clip-path="url(#poster)"><g class="camera">
+<rect x="46" y="133" width="292" height="414" rx="0" fill="url(#sky)" />
+<circle cx="82" cy="289" r="1.6" fill="#a3acf9"/>
+<circle cx="274" cy="280" r="1.3" fill="#eac8d4"/>
+<circle cx="94" cy="383" r="1" fill="#ffffff"/>
+<circle cx="313" cy="195" r="0.65" fill="#eac8d4"/>
+<circle cx="232" cy="215" r="1.6" fill="#eac8d4"/>
+<circle cx="280" cy="457" r="0.65" fill="#eac8d4"/>
+<circle cx="103" cy="326" r="1" fill="#ffffff"/>
+<circle cx="58" cy="134" r="1" fill="#eac8d4"/>
+<circle cx="285" cy="444" r="1" fill="#eac8d4"/>
+<circle cx="209" cy="439" r="1.6" fill="#ffffff"/>
+<circle cx="149" cy="279" r="0.65" fill="#a3acf9"/>
+<circle cx="210" cy="471" r="1.3" fill="#ffffff"/>
+<circle cx="85" cy="288" r="0.65" fill="#ffffff"/>
+<circle cx="185" cy="138" r="0.65" fill="#ffffff"/>
+<circle cx="288" cy="439" r="1.6" fill="#a3acf9"/>
+<circle cx="249" cy="417" r="0.65" fill="#eac8d4"/>
+<circle cx="264" cy="291" r="1.6" fill="#ffffff"/>
+<circle cx="233" cy="241" r="1" fill="#a3acf9"/>
+<circle cx="206" cy="289" r="0.65" fill="#ffffff"/>
+<circle cx="288" cy="294" r="1.6" fill="#ffffff"/>
+<circle cx="63" cy="441" r="1" fill="#eac8d4"/>
+<circle cx="193" cy="300" r="0.65" fill="#ffffff"/>
+<circle cx="76" cy="317" r="0.65" fill="#a3acf9"/>
+<circle cx="249" cy="142" r="1" fill="#a3acf9"/>
+<circle cx="328" cy="475" r="1" fill="#eac8d4"/>
+<circle cx="97" cy="404" r="1.6" fill="#a3acf9"/>
+<circle cx="332" cy="180" r="1.3" fill="#eac8d4"/>
+<circle cx="243" cy="420" r="1" fill="#a3acf9"/>
+<circle cx="77" cy="382" r="0.65" fill="#a3acf9"/>
+<circle cx="330" cy="376" r="1.3" fill="#a3acf9"/>
+<circle cx="96" cy="265" r="1.6" fill="#eac8d4"/>
+<circle cx="154" cy="267" r="1.6" fill="#a3acf9"/>
+<circle cx="222" cy="216" r="1.6" fill="#a3acf9"/>
+<circle cx="154" cy="204" r="1" fill="#a3acf9"/>
+<circle cx="52" cy="191" r="1.6" fill="#a3acf9"/>
+<circle cx="327" cy="447" r="1" fill="#eac8d4"/>
+<circle cx="183" cy="396" r="1.6" fill="#ffffff"/>
+<circle cx="162" cy="185" r="1.3" fill="#ffffff"/>
+<circle cx="204" cy="282" r="1.3" fill="#a3acf9"/>
+<circle cx="88" cy="335" r="1.6" fill="#eac8d4"/>
+<circle cx="231" cy="413" r="0.65" fill="#a3acf9"/>
+<circle cx="149" cy="235" r="1.6" fill="#eac8d4"/>
+<circle cx="182" cy="315" r="1" fill="#eac8d4"/>
+<circle cx="253" cy="240" r="0.65" fill="#ffffff"/>
+<circle cx="109" cy="283" r="1.3" fill="#eac8d4"/>
+<circle cx="161" cy="229" r="1" fill="#eac8d4"/>
+<circle cx="212" cy="467" r="1" fill="#ffffff"/>
+<circle cx="119" cy="311" r="1.3" fill="#a3acf9"/>
+<circle cx="241" cy="455" r="1.6" fill="#ffffff"/>
+<circle cx="324" cy="327" r="1.6" fill="#eac8d4"/>
+<circle cx="334" cy="344" r="0.65" fill="#eac8d4"/>
+<circle cx="68" cy="242" r="1.6" fill="#eac8d4"/>
+<circle cx="63" cy="461" r="1" fill="#a3acf9"/>
+<circle cx="251" cy="292" r="1.3" fill="#ffffff"/>
+<circle cx="149" cy="348" r="1.6" fill="#a3acf9"/>
+<circle cx="290" cy="171" r="1.3" fill="#ffffff"/>
+<circle cx="184" cy="278" r="0.65" fill="#a3acf9"/>
+<circle cx="101" cy="403" r="0.65" fill="#eac8d4"/>
+<circle cx="206" cy="443" r="1.6" fill="#eac8d4"/>
+<circle cx="148" cy="140" r="1.3" fill="#a3acf9"/>
+<circle cx="338" cy="415" r="1.3" fill="#eac8d4"/>
+<circle cx="188" cy="405" r="1" fill="#ffffff"/>
+<circle cx="246" cy="204" r="1" fill="#ffffff"/>
+<circle cx="219" cy="389" r="1.6" fill="#eac8d4"/>
+<circle cx="125" cy="463" r="0.65" fill="#eac8d4"/>
+<circle cx="171" cy="148" r="1.3" fill="#eac8d4"/>
+<circle cx="147" cy="429" r="1" fill="#a3acf9"/>
+<circle cx="60" cy="471" r="1.3" fill="#ffffff"/>
+<circle cx="336" cy="236" r="1" fill="#ffffff"/>
+<circle cx="296" cy="133" r="1.3" fill="#eac8d4"/>
+<circle cx="123" cy="170" r="1.6" fill="#a3acf9"/>
+<circle cx="190" cy="405" r="1" fill="#ffffff"/>
+<circle cx="270" cy="356" r="1.3" fill="#eac8d4"/>
+<circle cx="148" cy="133" r="1" fill="#a3acf9"/>
+<circle cx="313" cy="234" r="1.6" fill="#a3acf9"/>
+<circle cx="182" cy="403" r="1.6" fill="#a3acf9"/>
+<circle cx="97" cy="462" r="1.6" fill="#a3acf9"/>
+<circle cx="72" cy="138" r="1.3" fill="#ffffff"/>
+<circle cx="61" cy="179" r="1.6" fill="#ffffff"/>
+<circle cx="106" cy="291" r="0.65" fill="#eac8d4"/>
+<circle cx="197" cy="179" r="1" fill="#a3acf9"/>
+<circle cx="138" cy="335" r="1.3" fill="#a3acf9"/>
+<circle cx="203" cy="286" r="0.65" fill="#eac8d4"/>
+<circle cx="115" cy="366" r="0.65" fill="#eac8d4"/>
+<circle cx="270" cy="380" r="1.6" fill="#ffffff"/>
+<circle cx="298" cy="189" r="1" fill="#a3acf9"/>
+<circle cx="294" cy="202" r="1.6" fill="#a3acf9"/>
+<circle cx="256" cy="322" r="1.3" fill="#eac8d4"/>
+<circle cx="64" cy="390" r="1.6" fill="#eac8d4"/>
+<circle cx="155" cy="317" r="0.65" fill="#ffffff"/>
+<circle cx="281" cy="413" r="1" fill="#a3acf9"/>
+<circle cx="144" cy="262" r="1" fill="#ffffff"/>
+<circle cx="176" cy="391" r="1.3" fill="#eac8d4"/>
+<circle cx="256" cy="201" r="0.65" fill="#ffffff"/>
+<circle cx="248" cy="273" r="1.6" fill="#eac8d4"/>
+<circle cx="287" cy="210" r="1.3" fill="#ffffff"/>
+<circle cx="156" cy="369" r="0.65" fill="#a3acf9"/>
+<circle cx="226" cy="431" r="0.65" fill="#a3acf9"/>
+<circle cx="209" cy="177" r="1" fill="#ffffff"/>
+<circle cx="189" cy="422" r="0.65" fill="#ffffff"/>
+<circle cx="86" cy="276" r="1" fill="#ffffff"/>
+<circle cx="202" cy="298" r="1.6" fill="#eac8d4"/>
+<circle cx="61" cy="172" r="1" fill="#ffffff"/>
+<circle cx="324" cy="376" r="0.65" fill="#ffffff"/>
+<circle cx="239" cy="300" r="1.3" fill="#a3acf9"/>
+<circle cx="177" cy="453" r="1" fill="#eac8d4"/>
+<circle cx="66" cy="178" r="1.3" fill="#eac8d4"/>
+<circle cx="252" cy="323" r="1.6" fill="#a3acf9"/>
+<circle cx="246" cy="476" r="1.6" fill="#eac8d4"/>
+<circle cx="169" cy="188" r="0.65" fill="#eac8d4"/>
+<path transform="translate(86 268) scale(0.9)" fill="#ffefc2" d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12"/>
+<path transform="translate(283 238) scale(0.6)" fill="#ffefc2" d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12"/>
+<path transform="translate(290 388) scale(1.1)" fill="#ffefc2" d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12"/>
+<path transform="translate(128 438) scale(0.6)" fill="#ffefc2" d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12"/>
+<path transform="translate(251 424) scale(0.4)" fill="#ffefc2" d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12"/>
+<path transform="translate(70 337) scale(0.4)" fill="#ffefc2" d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12"/>
+<text x="192" y="172" fill="#fff5da" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.65" >ОТКРЫТАЯ ЛЕКЦИЯ</text>
+<text x="192" y="224" fill="#fff5d8" font-size="52" font-weight="900" text-anchor="middle" letter-spacing="1.5" >КОСМОС</text>
+<g transform="rotate(-22 192 339)">
+<ellipse cx="192" cy="339" rx="149" ry="30" stroke="#ffe5bb" stroke-width="8" fill="none"/>
+<ellipse cx="192" cy="339" rx="159" ry="40" stroke="#ffe5bb" stroke-width="2" fill="none"/>
+<ellipse cx="192" cy="339" rx="153" ry="34" stroke="#ffe5bb" stroke-width="2" fill="none"/>
+</g>
+<circle cx="192" cy="339" r="88" fill="url(#planet)"/>
+<g clip-path="url(#disc)"><g transform="rotate(-22 192 339)" opacity=".38">
+<path d="M90 282q100 42 210 0" stroke="#ffffbf" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 299q100 42 210 0" stroke="#fff0a3" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 317q100 42 210 0" stroke="#fff0a3" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 339q100 42 210 0" stroke="#fb794e" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 351q100 42 210 0" stroke="#c94b57" fill="none" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 386q100 42 210 0" stroke="#fd9552" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 399q100 42 210 0" stroke="#ffad5f" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</g></g><g transform="rotate(-22 192 339)">
+<path d="M43 339a149 30 0 0 0 298 0" stroke="#fff0c2" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M33 339a159 40 0 0 0 318 0" stroke="#fff0c2" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 339a153 34 0 0 0 306 0" stroke="#fff0c2" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="46" y="461" width="292" height="86" rx="0" fill="#e1f7f5" />
+<text x="67" y="511" fill="#28224c" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1" >СЕГОДНЯ</text>
+<text x="316" y="518" fill="#20183e" font-size="41" font-weight="700" text-anchor="end" letter-spacing="0" >18:30</text>
+</g>
+<rect x="59" y="402" width="120" height="36" rx="9" fill="#021748" opacity=".91"/>
+<circle cx="76" cy="420" r="5" fill="#ff766d"/>
+<text x="90" y="426" fill="#ffffff" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1" >ВИДЕО</text>
+<path d="M60 173V147H86M298 147H324V173M60 508V533H86M298 533H324V508" stroke="#ffffff" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="177" y="474" width="149" height="59" rx="10" fill="none" stroke="#fa6135" stroke-width="4" opacity="0" class="scan"/>
+<path d="M441 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="441" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >0 с</text>
+<path d="M551 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="551" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >1 с</text>
+<path d="M661 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="661" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >2 с</text>
+<path d="M771 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="771" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >3 с</text>
+<path d="M881 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="881" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >4 с</text>
+<path d="M991 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="991" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >5 с</text>
+<path d="M1101 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="1101" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >6 с</text>
+<path d="M1211 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="1211" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >7 с</text>
+<path d="M1321 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="1321" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >8 с</text>
+<path d="M1431 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="1431" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >9 с</text>
+<path d="M1541 176V538" stroke="#d8deef" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="1541" y="151" fill="#536480" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" >10 с</text>
+<rect x="620" y="201" width="79" height="277" rx="9" fill="#007d78" opacity=".075"/>
+<path d="M620 204V478M699 204V478" stroke="#007d78" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".55" stroke-dasharray="4 6"/>
+<rect x="1136" y="201" width="61" height="277" rx="9" fill="#a94c24" opacity=".075"/>
+<path d="M1136 204V478M1197 204V478" stroke="#a94c24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".55" stroke-dasharray="4 6"/>
+<path d="M437 281H1541" stroke="#5740df" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".32"/>
+<path d="M437 434H1541" stroke="#007d78" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".32"/>
+<g transform="translate(375,259)">
+<path d="M9 10a8 8 0 0 1 16 0v13a8 8 0 0 1-16 0ZM3 22a14 14 0 0 0 28 0M17 37v6M10 43h14" stroke="#5740df" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="374" y="429.0" width="4.5" height="10" rx="2" fill="#007d78" />
+<rect x="382" y="421.0" width="4.5" height="26" rx="2" fill="#007d78" />
+<rect x="390" y="414.0" width="4.5" height="40" rx="2" fill="#007d78" />
+<rect x="398" y="424.5" width="4.5" height="19" rx="2" fill="#007d78" />
+<rect x="406" y="419.5" width="4.5" height="29" rx="2" fill="#007d78" />
+<text x="592.5" y="220" fill="#5740df" font-size="25" font-weight="600" text-anchor="middle" letter-spacing="0" >Напомни про лекцию</text>
+<path d="M451 277v8M457 274v14M463 271v20M469 268v26M475 264v34M481 268v26M487 260v42M493 249v64M499 260v42M505 262v38M511 262v38M517 257v48M523 269v24M529 267v28M535 259v44M541 253v56M547 253v56M553 260v42M559 249v64M565 262v38M571 245v72M577 256v50M583 264v34M589 260v42M595 257v48M601 243v76M607 249v64M613 240v82M619 258v46M625 253v56M631 253v56M637 255v52M643 270v22M649 262v38M655 253v56M661 260v42M667 254v54M673 251v60M679 247v68M685 259v44M691 261v40M697 262v38M703 267v28M709 272v18M715 267v28M721 266v30M727 272v18M733 274v14" stroke="#6043f5" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M451 277v8M457 274v14M463 271v20M469 268v26M475 264v34M481 268v26M487 260v42M493 249v64M499 260v42M505 262v38M511 262v38M517 257v48M523 269v24M529 267v28M535 259v44M541 253v56M547 253v56M553 260v42M559 249v64M565 262v38M571 245v72M577 256v50M583 264v34M589 260v42M595 257v48M601 243v76M607 249v64M613 240v82M619 258v46M625 253v56M631 253v56M637 255v52M643 270v22M649 262v38M655 253v56M661 260v42M667 254v54M673 251v60M679 247v68M685 259v44M691 261v40M697 262v38M703 267v28M709 272v18M715 267v28M721 266v30M727 272v18M733 274v14" stroke="#021748" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0" class="seg0"/>
+<text x="866.5" y="220" fill="#5740df" font-size="25" font-weight="600" text-anchor="middle" letter-spacing="0" >за час до начала.</text>
+<path d="M766 277v8M772 271v20M778 270v22M784 261v40M790 261v40M796 251v60M802 248v66M808 252v58M814 265v32M820 263v36M826 270v22M832 260v42M838 260v42M844 245v72M850 257v48M856 257v48M862 241v80M868 242v78M874 245v72M880 266v30M886 267v28M892 263v36M898 262v38M904 248v66M910 256v50M916 256v50M922 253v56M928 253v56M934 258v46M940 268v26M946 271v20M952 267v28M958 266v30M964 272v18" stroke="#6043f5" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M766 277v8M772 271v20M778 270v22M784 261v40M790 261v40M796 251v60M802 248v66M808 252v58M814 265v32M820 263v36M826 270v22M832 260v42M838 260v42M844 245v72M850 257v48M856 257v48M862 241v80M868 242v78M874 245v72M880 266v30M886 267v28M892 263v36M898 262v38M904 248v66M910 256v50M916 256v50M922 253v56M928 253v56M934 258v46M940 268v26M946 271v20M952 267v28M958 266v30M964 272v18" stroke="#021748" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0" class="seg1"/>
+<text x="1240.5" y="220" fill="#5740df" font-size="25" font-weight="600" text-anchor="middle" letter-spacing="0" >Нет, за полчаса!</text>
+<path d="M1136 277v8M1142 273v16M1148 263v36M1154 256v50M1160 251v60M1166 253v56M1172 262v38M1178 254v54M1184 263v36M1190 266v30M1196 262v38M1202 251v60M1208 246v70M1214 240v82M1220 249v64M1226 254v54M1232 254v54M1238 260v42M1244 267v28M1250 270v22M1256 262v38M1262 257v48M1268 246v70M1274 255v52M1280 257v48M1286 245v72M1292 264v34M1298 255v52M1304 268v26M1310 269v24M1316 261v40M1322 267v28M1328 267v28M1334 260v42M1340 268v26" stroke="#6043f5" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1136 277v8M1142 273v16M1148 263v36M1154 256v50M1160 251v60M1166 253v56M1172 262v38M1178 254v54M1184 263v36M1190 266v30M1196 262v38M1202 251v60M1208 246v70M1214 240v82M1220 249v64M1226 254v54M1232 254v54M1238 260v42M1244 267v28M1250 270v22M1256 262v38M1262 257v48M1268 246v70M1274 255v52M1280 257v48M1286 245v72M1292 264v34M1298 255v52M1304 268v26M1310 269v24M1316 261v40M1322 267v28M1328 267v28M1334 260v42M1340 268v26" stroke="#021748" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0" class="seg2"/>
+<text x="659.5" y="373" fill="#007d78" font-size="25" font-weight="600" text-anchor="middle" letter-spacing="0" >Угу.</text>
+<path d="M620 430v8M626 419v30M632 414v40M638 422v24M644 415v38M650 411v46M656 415v38M662 404v60M668 396v76M674 397v74M680 401v66M686 408v52M692 413v42M698 425v18" stroke="#00a69e" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M620 430v8M626 419v30M632 414v40M638 422v24M644 415v38M650 411v46M656 415v38M662 404v60M668 396v76M674 397v74M680 401v66M686 408v52M692 413v42M698 425v18" stroke="#021748" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0" class="seg3"/>
+<text x="1092.0" y="373" fill="#007d78" font-size="25" font-weight="600" text-anchor="middle" letter-spacing="0" >Хорошо, я поста…</text>
+<path d="M987 430v8M993 422v24M999 424v20M1005 422v24M1011 422v24M1017 421v26M1023 411v46M1029 418v32M1035 408v52M1041 393v82M1047 405v58M1053 411v46M1059 408v52M1065 414v40M1071 419v30M1077 419v30M1083 397v74M1089 406v56M1095 390v88M1101 392v84M1107 396v76M1113 396v76M1119 412v44M1125 415v38M1131 423v22M1137 413v42M1143 414v40M1149 402v64M1155 407v54M1161 415v38M1167 414v40M1173 415v38M1179 420v28M1185 423v22M1191 427v14" stroke="#00a69e" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M987 430v8M993 422v24M999 424v20M1005 422v24M1011 422v24M1017 421v26M1023 411v46M1029 418v32M1035 408v52M1041 393v82M1047 405v58M1053 411v46M1059 408v52M1065 414v40M1071 419v30M1077 419v30M1083 397v74M1089 406v56M1095 390v88M1101 392v84M1107 396v76M1113 396v76M1119 412v44M1125 415v38M1131 423v22M1137 413v42M1143 414v40M1149 402v64M1155 407v54M1161 415v38M1167 414v40M1173 415v38M1179 420v28M1185 423v22M1191 427v14" stroke="#021748" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0" class="seg4"/>
+<text x="1457.5" y="373" fill="#007d78" font-size="25" font-weight="600" text-anchor="middle" letter-spacing="0" >В шесть.</text>
+<path d="M1380 430v8M1386 417v34M1392 421v26M1398 416v36M1404 402v64M1410 406v56M1416 406v56M1422 407v54M1428 415v38M1434 419v30M1440 407v54M1446 397v74M1452 395v78M1458 399v70M1464 412v44M1470 413v42M1476 402v64M1482 409v50M1488 412v44M1494 420v28M1500 416v36M1506 415v38M1512 408v52M1518 414v40M1524 414v40M1530 421v26" stroke="#00a69e" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1380 430v8M1386 417v34M1392 421v26M1398 416v36M1404 402v64M1410 406v56M1416 406v56M1422 407v54M1428 415v38M1434 419v30M1440 407v54M1446 397v74M1452 395v78M1458 399v70M1464 412v44M1470 413v42M1476 402v64M1482 409v50M1488 412v44M1494 420v28M1500 416v36M1506 415v38M1512 408v52M1518 414v40M1524 414v40M1530 421v26" stroke="#021748" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0" class="seg5"/>
+<path d="M659 481v13" stroke="#007d78" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="659" cy="481" r="3" fill="#007d78"/>
+<text x="659" y="523" fill="#007d78" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" >Бэкченнел</text>
+<path d="M1166 481v13" stroke="#a94c24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="1166" cy="481" r="3" fill="#a94c24"/>
+<text x="1166" y="523" fill="#a94c24" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0" >Перебивание</text>
+<g class="play" opacity="0">
+<path d="M441 178V475" stroke="#021748" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M433 169h16l-8 12Z" fill="#021748"/>
+<circle cx="441" cy="475" r="4" fill="#021748"/>
+</g>
+<rect x="46" y="576" width="1508" height="108" rx="18" fill="#f2f5fb" />
+<path d="M439 621l10 10-10 10" stroke="#8396b7" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M916 621l10 10-10 10" stroke="#8396b7" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="71" y="615" fill="#5740df" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.7" >ВРЕМЯ В КАДРЕ</text>
+<g class="event0">
+<text x="71" y="658" fill="#021748" font-size="30" font-weight="600" text-anchor="start" letter-spacing="0" >Лекция в 18:30</text>
+</g>
+<text x="501" y="615" fill="#a94c24" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.7" >УТОЧНЕНИЕ</text>
+<g class="event1">
+<text x="501" y="658" fill="#021748" font-size="30" font-weight="600" text-anchor="start" letter-spacing="0" >За час   →   за полчаса</text>
+</g>
+<text x="980" y="615" fill="#007d78" font-size="18" font-weight="700" text-anchor="start" letter-spacing="1.7" >ВЫЗОВ ИНСТРУМЕНТА</text>
+<g class="event2">
+<text x="980" y="658" fill="#021748" font-size="29" font-weight="600" text-anchor="start" letter-spacing="0" font-family="Liberation Mono, Courier New, monospace">set_reminder(time=&quot;18:00&quot;)</text>
+</g>
+<text x="46" y="708" fill="#536480" font-size="16" font-weight="500" text-anchor="start" letter-spacing="0" >Иллюстрация · Видеопоток и речь смоделированы</text>
+<style>@media (prefers-reduced-motion:no-preference){@keyframes camera{0%,4%,100%{transform:translate(-29px,-21px) scale(1.145)}17%,94%{transform:translate(0px,0px) scale(1)}} .camera{animation:camera 12s linear infinite}@keyframes scan{0%,17.50%{opacity:0}18.50%,30.83%{opacity:1}32.83%,100%{opacity:0}} .scan{animation:scan 12s linear infinite}@keyframes seg0{0%,0.76%{opacity:0}1.76%,22.20%{opacity:1}24.20%,100%{opacity:0}} .seg0{animation:seg0 12s linear infinite}@keyframes seg1{0%,24.62%{opacity:0}25.62%,39.85%{opacity:1}41.85%,100%{opacity:0}} .seg1{animation:seg1 12s linear infinite}@keyframes seg2{0%,52.65%{opacity:0}53.65%,68.48%{opacity:1}70.48%,100%{opacity:0}} .seg2{animation:seg2 12s linear infinite}@keyframes seg3{0%,13.56%{opacity:0}14.56%,19.54%{opacity:1}21.54%,100%{opacity:0}} .seg3{animation:seg3 12s linear infinite}@keyframes seg4{0%,41.36%{opacity:0}42.36%,57.27%{opacity:1}59.27%,100%{opacity:0}} .seg4{animation:seg4 12s linear infinite}@keyframes seg5{0%,71.13%{opacity:0}72.13%,82.88%{opacity:1}84.88%,100%{opacity:0}} .seg5{animation:seg5 12s linear infinite}@keyframes play{0%{opacity:0;transform:translateX(0px)}1%{opacity:1}83.333%{opacity:1;transform:translateX(1100px)}85%,100%{opacity:0;transform:translateX(1100px)}} .play{animation:play 12s linear infinite}@keyframes event0{0%,17.83%{opacity:0}19.83%,98%{opacity:1}100%{opacity:0}} .event0{animation:event0 12s linear infinite}@keyframes event1{0%,54.58%{opacity:0}56.58%,98%{opacity:1}100%{opacity:0}} .event1{animation:event1 12s linear infinite}@keyframes event2{0%,69.67%{opacity:0}71.67%,98%{opacity:1}100%{opacity:0}} .event2{animation:event2 12s linear infinite}}</style>
+</svg>

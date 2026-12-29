@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FullDuplex · Полнодуплексный диалог</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="tools-demo">
+    <main class="ot-shell">
+      <header class="ot-header">
+        <a class="ot-brand" href="./"
+          ><span
+            ><svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              viewBox="0 0 24 24"
+            >
+              <path d="M2 10v4m4-8v12M10 3v18m4-13v8m4-11v14m4-9v4" /></svg></span
+          >FullDuplex<span class="ot-brand-caption">Голос<span data-video hidden> · камера · экран</span></span></a
+        >
+        <span class="ot-session" id="state"><span></span><b>Готов к разговору</b></span>
+      </header>
+      <div class="ot-page-intro">
+        <h1>Говорите. <span>Перебивайте.<span data-video hidden> Показывайте.</span></span></h1>
+        <p>Полнодуплексный голосовой собеседник слышит вас и отвечает одновременно.</p>
+      </div>
+      <details class="prompts">
+        <summary>Персонажный промпт</summary>
+        <textarea id="prompt" rows="3" aria-label="Персонажный промпт"></textarea>
+        <button id="reset">Сбросить</button>
+      </details>
+      <div class="ot-device-row">
+        <label class="ot-device-select"
+          ><select id="device" aria-label="Микрофон">
+            <option value="">Микрофон по умолчанию</option>
+          </select></label
+        >
+        <label class="ot-device-select">Голос<select id="voice"></select></label>
+        <label class="upload"
+          >Загрузить образец голоса (WAV до 20 с)<input id="file" type="file" accept=".wav,audio/wav"
+        /></label>
+        <audio controls id="listen" aria-label="Прослушать образец голоса" preload="none"></audio>
+        <label class="ot-device-select"
+          ><select id="scenario" aria-label="Сценарий">
+            <option value="tools">С инструментами</option>
+            <option value="plain">Обычный разговор</option>
+          </select></label
+        >
+      </div>
+      <p class="ot-error" id="error" role="alert" hidden></p>
+      <p id="recording-info">Запись разговора хранится в браузере до следующего звонка.<span data-video hidden> При включённой камере или демонстрации экрана браузер записывает видео и отправляет кадры на сервер.</span></p>
+      <p id="network" hidden>Инструменты могут передавать запросы и адреса внешним сервисам даже с локальной моделью.</p>
+      <p id="external" hidden>
+        Внешняя модель получает текст разговора, результаты инструментов и выбранные кадры.
+      </p>
+      <section class="ot-video-panel" data-video hidden>
+        <div class="ot-video-content">
+          <div class="ot-video-heading"><h2>Камера и экран</h2></div>
+          <div class="ot-video-controls">
+            <button id="camera" aria-pressed="false">Камера</button>
+            <button id="screen" aria-pressed="false">Показать экран</button>
+            <button id="clear" class="ot-video-off" disabled>Выключить</button>
+          </div>
+          <div class="ot-video-status" id="source">Видео выключено</div>
+        </div>
+        <div class="ot-video-preview" data-empty="true">
+          <video id="video" muted autoplay playsinline hidden></video>
+          <span class="ot-video-placeholder" id="placeholder">Предпросмотр</span>
+        </div>
+      </section>
+      <section class="ot-workspace">
+        <section class="ot-conversation">
+          <header class="ot-conversation-header">
+            <h2>Разговор</h2>
+            <div class="ot-conversation-meta">
+              <span class="ot-stopwatch" id="time">00:00</span
+              ><span class="ot-duplex-label">Можно перебивать</span>
+            </div>
+          </header>
+          <div class="ot-transcript" id="chat" role="log">
+            <div class="ot-welcome">
+              <div class="ot-voice-art" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span
+                ><span></span>
+              </div>
+              <span class="ot-eyebrow">ПРОСТО СКАЖИТЕ</span>
+              <h3>О чём<br />поговорим?</h3>
+              <p>Задайте вопрос. Можно перебивать на полуслове.<span data-video hidden><br />Попробуйте показать что-нибудь в камеру.</span></p>
+              <div class="ot-examples">
+                <span>«Расскажи короткую сказку»</span><span data-video hidden>«Что у меня в руке?»</span>
+              </div>
+            </div>
+          </div>
+          <footer class="ot-conversation-footer">
+            <div class="ot-voice-status" id="status" role="status">Начните с голоса</div>
+            <button class="ot-mic-button" id="toggle" disabled>Начать разговор</button>
+            <label class="ot-volume"
+              >Громкость<input id="volume" type="range" min="0" max="100" value="90"
+            /></label>
+            <p class="ot-conversation-note">
+              Говорите свободно — нажимать кнопку для каждой реплики не нужно.
+            </p>
+          </footer>
+        </section>
+        <aside class="ot-tools-panel">
+          <header class="ot-tools-header">
+            <h2 id="heading">Инструменты</h2>
+            <span class="ot-tools-count" id="count">0</span>
+          </header>
+          <div class="ot-tools-scroll" id="tools"></div>
+        </aside>
+      </section>
+      <nav id="downloads" aria-label="Записи разговора"></nav>
+      <footer class="ot-page-footer">
+        <span>Слышит и отвечает одновременно</span><span>Новый разговор очищает переписку</span>
+      </footer>
+    </main>
+  </body>
+</html>

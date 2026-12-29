@@ -1,0 +1,154 @@
+html, body { margin: 0; min-width: 320px; }
+* { box-sizing: border-box; }
+
+.tools-demo {
+  --ot-ink: #18253b;
+  --ot-muted: #78818f;
+  --ot-line: #e6e9ef;
+  --ot-accent: #5160df;
+  min-height: 100vh;
+  padding: 0 40px;
+  background: #f6f7fa;
+  color: var(--ot-ink);
+  font-family: "Onest", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+
+  button, select, input { font: inherit; }
+  button, a, select, input, summary { -webkit-tap-highlight-color: transparent; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; opacity: .44; }
+  button, a, select, input, summary { &:focus-visible { outline: 3px solid #8498ff; outline-offset: 4px; } }
+  button, a { transition: background .16s, color .16s, transform .16s; }
+  a { text-decoration: none; color: inherit; }
+  h1, h2, h3, p { margin: 0; }
+  svg { flex-shrink: 0; }
+
+  .ot-shell { max-width: 1400px; margin: 0 auto; }
+  .ot-header { min-height: 90px; display: flex; align-items: center; justify-content: space-between; gap: 18px; border-bottom: 1px solid var(--ot-line); }
+  .ot-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 750; letter-spacing: -.6px; font-size: 19px; }
+  .ot-brand > span:first-child { display: grid; place-items: center; width: 37px; height: 37px; border-radius: 12px; background: #202d49; color: #cbd6ff; }
+  .ot-brand .ot-brand-caption { margin-left: 12px; padding-left: 20px; border-left: 1px solid #d9dee8; color: var(--ot-muted); font-size: 12px; font-weight: 450; letter-spacing: 0; }
+  .ot-session { display: inline-flex; align-items: center; gap: 8px; color: #778092; font-size: 12px; }
+  .ot-session > span { width: 6px; height: 6px; border-radius: 50%; background: #a3adbd; }
+  .ot-session[data-state="live"] { color: #297454; > span { background: #32ab77; box-shadow: 0 0 0 4px #32ab7714; } }
+  .ot-session[data-state="connecting"] > span { background: #c9992d; animation: ot-pulse 1.5s ease-in-out infinite; }
+  .ot-page-intro { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 32px 0 24px; }
+  .ot-page-intro h1 { font-size: clamp(29px, 3vw, 40px); font-weight: 600; letter-spacing: -1.7px; line-height: 1.2; }
+  .ot-page-intro h1 span { color: #7c879a; }
+  .ot-page-intro > p { max-width: 330px; color: var(--ot-muted); font-size: 13px; line-height: 1.6; }
+  .ot-device-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 2px 14px; }
+  .ot-device-select { display: flex; align-items: center; gap: 8px; color: #7b8492; min-width: 0; }
+  .ot-device-select select { border: 0; background: transparent; color: #697488; font-size: 12px; max-width: 360px; padding: 7px 8px 7px 0; text-overflow: ellipsis; }
+  .ot-device-select select:disabled { opacity: .7; }
+  .ot-workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; height: clamp(620px, calc(100dvh - 280px), 820px); }
+  .ot-page-footer { display: flex; justify-content: space-between; gap: 16px; padding: 17px 2px 24px; color: #9199a7; font-size: 10px; }
+  .ot-error { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; padding: 14px 18px; background: #fff0ed; border: 1px solid #ffdad2; border-radius: 12px; color: #993e32; line-height: 1.5; }
+  .ot-eyebrow { font-size: 9px; font-weight: 650; letter-spacing: 1.8px; }
+
+  .ot-video-panel { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-width: 0; margin-bottom: 22px; padding: 19px 22px; border: 1px solid #e0e5ef; border-radius: 20px; background: linear-gradient(110deg, #fff, #f2f5fc); }
+  .ot-video-content { min-width: 0; }
+  .ot-video-heading { display: flex; align-items: center; gap: 11px; }
+  .ot-video-heading h2 { margin: 0; color: #374866; font-size: 14px; font-weight: 600; letter-spacing: -.15px; }
+  .ot-video-controls { display: flex; flex-wrap: wrap; gap: 7px; margin: 14px 0 10px; }
+  .ot-video-controls button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 35px; padding: 7px 12px; border: 1px solid #dfe5f0; border-radius: 10px; background: #fff; color: #667792; font-size: 11px; font-weight: 550; }
+  .ot-video-controls button:hover:enabled { color: #455a9c; border-color: #bfcbee; background: #f4f7ff; }
+  .ot-video-controls button[aria-pressed="true"] { color: #425bbb; border-color: #c3cff6; background: #eaf0ff; box-shadow: 0 2px 7px #8ea3df16; }
+  .ot-video-controls .ot-video-off { color: #9199a7; background: transparent; border-color: transparent; font-weight: 450; }
+  .ot-video-controls .ot-video-off:hover:enabled { color: #9c5a56; background: #fff2ef; border-color: #f0dedb; }
+  .ot-video-status { display: flex; align-items: flex-start; gap: 6px; min-height: 16px; color: #8390a5; font-size: 10px; line-height: 1.6; }
+  .ot-video-preview { position: relative; width: 252px; aspect-ratio: 16 / 9; border: 1px solid #dfe6f2; border-radius: 13px; overflow: hidden; flex-shrink: 0; background: #18263d; }
+  .ot-video-preview video { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .ot-video-preview video[hidden] { display: none; }
+  .ot-video-preview[data-empty="true"] { background: linear-gradient(135deg, #eff3fb, #f9fbff); border-style: dashed; }
+  .ot-video-placeholder { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px; height: 100%; color: #a0adc3; font-size: 10px; }
+
+  .ot-conversation { display: flex; flex-direction: column; overflow: hidden; position: relative; min-width: 0; min-height: 0; border: 1px solid #24334b; border-radius: 25px; background: radial-gradient(ellipse at 55% 25%, #23385b66, transparent 63%), #111e33; color: #f8f9ff; box-shadow: 0 14px 35px #0f243c0c; }
+  .ot-conversation-header { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 0 28px; padding: 24px 0 20px; border-bottom: 1px solid #ffffff10; }
+  .ot-conversation-header h2 { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 500; }
+  .ot-duplex-label { border-radius: 20px; padding: 6px 9px; border: 1px solid #ffffff10; font-size: 9px; color: #a4afc4; }
+  .ot-conversation-meta { display: flex; align-items: center; gap: 8px; }
+  .ot-stopwatch { display: inline-flex; align-items: center; gap: 6px; border-radius: 20px; padding: 6px 10px; border: 1px solid #ffffff10; color: #a4afc4; font-size: 10px; font-variant-numeric: tabular-nums; letter-spacing: .4px; white-space: nowrap; }
+  .ot-conversation[data-active="true"] .ot-stopwatch { color: #dbe5fb; background: #ffffff08; border-color: #ffffff22; }
+  .ot-transcript { flex: 1; overflow: auto; min-height: 0; padding: 26px 28px 12px; scrollbar-width: thin; scrollbar-color: #ffffff26 transparent; }
+  .ot-welcome { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 0 18px; }
+  .ot-voice-art { display: flex; align-items: center; justify-content: center; gap: 7px; height: 78px; width: 190px; margin: 0 0 26px; position: relative; }
+  .ot-voice-art::before { content: ''; position: absolute; inset: -35px -15px; background: radial-gradient(ellipse, #728bed27, transparent 70%); }
+  .ot-voice-art span { position: relative; width: 5px; height: 20px; border-radius: 20px; background: linear-gradient(#c4d4ff, #849dff77); box-shadow: 0 0 16px #849dff22; }
+  .ot-voice-art span:nth-child(2), .ot-voice-art span:nth-child(6) { height: 40px; }
+  .ot-voice-art span:nth-child(3), .ot-voice-art span:nth-child(5) { height: 58px; }
+  .ot-voice-art span:nth-child(4) { height: 78px; }
+  .ot-conversation[data-active="true"] .ot-voice-art span { animation: ot-voice 1.5s ease-in-out infinite alternate; }
+  .ot-voice-art span:nth-child(2n) { animation-delay: -.4s !important; }
+  .ot-voice-art span:nth-child(3n) { animation-delay: -.9s !important; }
+  .ot-welcome .ot-eyebrow { color: #97a8d6; font-size: 8px; margin-bottom: 14px; }
+  .ot-welcome h3 { font-size: clamp(26px, 2.6vw, 37px); font-weight: 450; line-height: 1.16; letter-spacing: -1.2px; }
+  .ot-welcome > p { margin-top: 16px; color: #9ca9bd; font-size: 12px; line-height: 1.75; }
+  .ot-examples { margin-top: 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .ot-examples > span { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid #a8bcec16; border-radius: 9px; background: #ffffff03; font-size: 10px; color: #bdc8dc; }
+  .ot-message { display: flex; flex-direction: column; align-items: flex-start; margin: 0 0 24px; animation: ot-enter .2s ease-out; }
+  .ot-message[data-who="user"] { align-items: flex-end; }
+  .ot-message-author { margin: 0 3px 7px; color: #9daac0; font-size: 9px; }
+  .ot-bubble { max-width: 93%; padding: 14px 17px; background: #ffffff0d; border: 1px solid #ffffff08; border-radius: 3px 16px 16px; color: #e9edf5; font-size: 13px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .ot-message[data-who="user"] .ot-bubble { border-radius: 16px 3px 16px 16px; background: #6173cb30; border-color: #a9b9ff10; }
+  .ot-conversation-footer { position: relative; display: flex; flex-direction: column; align-items: center; padding: 14px 26px 23px; background: linear-gradient(#111e3300, #111e33 20%); }
+  .ot-voice-status { display: flex; align-items: center; justify-content: center; gap: 7px; height: 18px; font-size: 10px; color: #aebbd0; margin-bottom: 12px; }
+  .ot-mic-button { display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid #e4eaff66; min-height: 49px; min-width: 220px; padding: 12px 22px; border-radius: 15px; color: #263959; background: #e5ecff; font-size: 12px; font-weight: 650; box-shadow: 0 3px 18px #94adff15; }
+  .ot-mic-button:hover { background: #fff; transform: translateY(-1px); }
+  .ot-mic-button[data-running="true"] { background: #ffffff0a; color: #dce5f9; border-color: #ffffff25; box-shadow: none; }
+  .ot-mic-button[data-running="true"]:hover { background: #ffffff15; }
+  .ot-volume { display: flex; align-items: center; gap: 9px; margin-top: 17px; color: #8493ab; }
+  .ot-volume input { width: 88px; height: 3px; accent-color: #a7b9e8; cursor: pointer; }
+  .ot-conversation-note { color: #7988a0; font-size: 9px; text-align: center; line-height: 1.5; margin-top: 15px; }
+
+  .ot-tools-panel { display: flex; flex-direction: column; min-width: 0; min-height: 0; border-radius: 25px; background: #fff; border: 1px solid var(--ot-line); overflow: hidden; }
+  .ot-tools-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 28px; padding: 25px 0 21px; border-bottom: 1px solid #eef0f4; }
+  .ot-tools-header h2 { display: flex; align-items: center; gap: 12px; font-size: 21px; font-weight: 550; letter-spacing: -.6px; margin-top: 8px; }
+  .ot-tools-count { display: grid; place-items: center; min-width: 26px; height: 26px; border-radius: 9px; background: #f3f5f9; color: #788499; font-size: 11px; }
+  .ot-tools-scroll { overflow: auto; padding: 24px; min-height: 0; scrollbar-width: thin; scrollbar-color: #e0e5ed transparent; }
+  .ot-capability { padding: 23px 20px; display: flex; align-items: center; gap: 17px; border-radius: 16px; margin-bottom: 14px; border: 1px solid #e9edf6; background: linear-gradient(110deg, #f4f6fc, #fcfdff); }
+  .ot-capability h3 { font-size: 13px; font-weight: 550; margin-bottom: 7px; }
+  .ot-capability p { color: #8992a2; font-size: 11px; line-height: 1.7; }
+  .ot-tool-card { overflow: hidden; border: 1px solid var(--ot-line); border-radius: 17px; margin-bottom: 18px; animation: ot-enter .24s ease-out; }
+  .ot-tool-card:last-child { margin-bottom: 0; }
+}
+
+@keyframes ot-pulse { 50% { opacity: .55; } }
+@keyframes ot-voice { from { transform: scaleY(.6); opacity: .65; } to { transform: scaleY(1); opacity: 1; } }
+@keyframes ot-enter { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.tools-demo {
+  [hidden] { display: none !important; }
+  .ot-device-row { flex-wrap: wrap; }
+  .ot-device-select select { max-width: min(250px, 73vw); }
+  .ot-device-row, .prompts, #external, #network, #recording-info { font-size: 13px; color: #53627b; }
+  .ot-session b { font-weight: 450; }
+  .prompts { margin-bottom: 20px; padding: 18px; border: 1px solid #788ca54d; border-radius: 18px; }
+  .prompts summary { cursor: pointer; font-weight: 600; }
+  .prompts textarea { display: block; width: 100%; padding: 12px; margin: 12px 0; resize: vertical; font: inherit; border: 1px solid #c6cedb; border-radius: 9px; }
+  .upload, .prompts button, #downloads a { cursor: pointer; display: inline-block; padding: 8px 12px; border: 1px solid #c6cedb; border-radius: 9px; color: #3a4456; background: white; }
+  .upload { border-style: dashed; position: relative; }
+  .upload input { position: absolute; inset: 0; cursor: pointer; opacity: 0; width:100%; }
+  #listen { height: 32px; width: 215px; }
+  #external, #network, #recording-info { margin: 4px 0 10px; }
+  #downloads { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+  .ot-tool-card, .ot-capability { padding: 19px; margin-bottom: 14px; }
+  .ot-tool-card p, .ot-tool-card details { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; margin-top: 12px; line-height: 1.6; }
+  .ot-tool-card canvas { width: 100%; max-height: 260px; }
+  .ot-tool-card a { color: #5160df; }
+  .route-map { height: 280px; margin: 14px 0; border-radius: 12px; background: #e9edf4; isolation: isolate; }
+  .route-pin { display: grid; place-items: center; border: 2px solid white; border-radius: 50%; background: #263584; color: white; font: bold 13px sans-serif; box-shadow: 0 1px 5px #172b5770; }
+  .ot-tool-card summary { cursor: pointer; color: #78818f; }
+  .ot-workspace { height: clamp(590px, calc(100dvh - 200px), 810px); }
+  @media(max-width: 860px) {
+    padding: 0 16px;
+    .ot-header { min-height: 68px; }
+    .ot-brand-caption, .ot-page-intro > p { display: none; }
+    .ot-workspace { grid-template-columns: minmax(0, 1fr); height: auto; }
+    .ot-conversation { height: 630px; }
+    .ot-device-row { gap: 9px; }
+    .ot-video-panel { flex-wrap: wrap; padding: 14px; gap: 10px; }
+    .ot-video-preview { width: min(100%, 220px); }
+    .ot-video-controls { gap: 4px; }
+    .ot-video-controls button { padding: 5px 8px; }
+  }
+}

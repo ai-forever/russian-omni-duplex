@@ -1,0 +1,10 @@
+# Authorization key from the GigaChat API project, without the Basic prefix.
+provider = "gigachat"
+model = "GigaChat-3-Lightning"
+credentials_env = "GIGACHAT_CREDENTIALS"
+scope = "GIGACHAT_API_PERS"
+# Without verification, credentials and conversations can be intercepted.
+# Set this to true before using a trusted CA bundle.
+verify_tls = false
+# proxy_env = "THINKER_PROXY_URL"
+# ca_bundle = "/path/to/ca-bundle.pem"
