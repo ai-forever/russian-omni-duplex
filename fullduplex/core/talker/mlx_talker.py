@@ -1,9 +1,12 @@
-"""MLX transformer for Apple GPUs. PyTorch keeps the embeddings, heads, perception and codec."""
+"""MLX transformer for Apple GPUs. PyTorch keeps the embeddings, heads and perception."""
+
+import logging
 
 import mlx.core as mx
 import mlx.nn as nn
 import torch
 
+from .mlx_codec import MlxDecoder, supports
 from .model import Talker
 
 
@@ -62,6 +65,11 @@ class MlxTalker(Talker):
         mx.eval(self.norms)
         for module in (m.llm.layers, m.ctrl_branch, m.audio_branch):
             module.to("meta")
+        codec = m.audio_codec
+        if supports(codec.audio_decoder):
+            codec.audio_decoder = MlxDecoder(codec.audio_decoder)
+        else:
+            logging.getLogger(__name__).warning("Unknown codec decoder, using slower PyTorch code")
         torch.mps.empty_cache()
 
     def new_caches(self, max_len):
