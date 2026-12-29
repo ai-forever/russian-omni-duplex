@@ -12,6 +12,7 @@ Language: [EN](./README.md), [RU](./README_RU.md)
   <a href="https://github.com/ai-forever/russian-omni-duplex"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-Code-24292f?logo=github&amp;logoColor=white"></a>
   <a href="https://arxiv.org/abs/2612.45296"><img alt="arXiv Technical Report" src="https://img.shields.io/badge/arXiv-Technical%20Report-B31B1B?logo=arxiv&amp;logoColor=white"></a>
   <a href="https://huggingface.co/ai-forever/russian-omni-duplex"><img alt="Hugging Face checkpoints" src="https://img.shields.io/badge/Hugging%20Face-Weights-FFD21E?logo=huggingface"></a>
+  <a href="https://habr.com/ru/companies/sberbank/articles/1126616/"><img alt="Habr article in Russian" src="https://img.shields.io/badge/Habr-Article-3A7086?logo=habr&amp;logoColor=white"></a>
 </p>
 
 OMNIVIA (Omni-Modal Neural Interactive Voice & Intelligence Assistant) — the first open Russian‑language omnimodal full‑duplex system. Your personal assistant that sees and listens while it speaks.
