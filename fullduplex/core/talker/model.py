@@ -15,6 +15,7 @@ import torch.nn.functional as F
 from omegaconf import OmegaConf
 
 from .checkpoint import load_config, restore_weights
+from .graphs import move_padding_to_host
 
 # Input energy uses 16 bins and a separate embedding for missing audio.
 N_BINS, DB_FLOOR, DB_STEP = 16, -80.0, 5.0
@@ -34,10 +35,19 @@ class Control(IntEnum):
 SPK_DIM, SPK_SR = 192, 16000  # TitaNet-L
 
 
+def default_device():
+    if torch.cuda.is_available():
+        return "cuda"
+    if torch.backends.mps.is_available():
+        return "mps"
+    raise RuntimeError("The Talker requires an NVIDIA or Apple GPU. PyTorch found neither.")
+
+
 class Talker:
     """Loaded acoustic model and per-frame inference operations."""
 
-    def __init__(self, config_path, ckpt, codec=None, device="cuda"):
+    def __init__(self, config_path, ckpt, codec=None, device=None):
+        device = torch.device(default_device() if device is None else device)
         cfg = load_config(config_path)
         mc = cfg.model
         if codec:
@@ -57,11 +67,15 @@ class Talker:
             m = m.to(device=device, dtype=torch.bfloat16)
         else:
             m = m.to(device=device)
+        if device.type != "cuda":
+            # NeMo's fp32_precision() casts bf16 weights only on CUDA.
+            m.audio_codec.float()
+            move_padding_to_host(m.audio_codec)
         m.eval()
         m.perception.preprocessor.featurizer.dither = 0.0
         m.perception.preprocessor.featurizer.pad_to = 0
         m.perception.encoder.setup_streaming_params()
-        self.m, self.device = m, torch.device(device)
+        self.m, self.device = m, device
         self.tok = m.tokenizer
         self.n_ctrl = int(m.control_head.out_features)
         self.K, self.V = int(m._num_codebooks), int(m.speech_vocab_size)
@@ -76,9 +90,12 @@ class Talker:
                 sc, _ = m.audio_codec.encode(
                     audio=z, audio_len=torch.tensor([z.shape[1]], device=self.device)
                 )
+            if self.device.type == "mps":
+                sc = sc.cpu()  # MPS has no torch.mode.
             self.silence = torch.mode(sc[0, :, 5:-5], dim=1).values.reshape(
                 1, -1
             )  # the codes of digital silence
+            self.silence = self.silence.to(self.device)
             delay = torch.full((1, self.K), m.speech_delay_id, device=self.device, dtype=torch.long)
             self.delay_emb = sum(m.embed_audio_tokens[k](delay[..., k]) for k in range(self.K))
 

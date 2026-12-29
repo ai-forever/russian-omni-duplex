@@ -11,7 +11,7 @@ import soundfile as sf
 import soxr
 
 from .assets import DEFAULT_VOICES, prepare_assets
-from .talker import Talker
+from .talker import load_talker
 from .talker.asr import Recognizer
 from .talker.graphs import DecodeGraphs
 from .talker.loop import Loop
@@ -45,7 +45,7 @@ class Config:
 
 
 class Runtime(AbstractContextManager):
-    """One CUDA model and one CPU ASR process. Open conversations sequentially."""
+    """One GPU model and one CPU ASR process. Open conversations sequentially."""
 
     def __init__(self, config: Config):
         self._voice_dir = prepare_assets(config)
@@ -53,8 +53,9 @@ class Runtime(AbstractContextManager):
         self._lock = Lock()
         self._session = None
         self._vision = VisionIntent(config.vision_dir) if config.supports_video else None
-        self.talker = Talker(config.model_config, config.checkpoint, codec=config.codec)
-        self._graphs = DecodeGraphs() if config.cuda_graphs else None
+        self.talker = load_talker(config.model_config, config.checkpoint, codec=config.codec)
+        use_graphs = config.cuda_graphs and self.talker.device.type == "cuda"
+        self._graphs = DecodeGraphs() if use_graphs else None
         self.output_rate = self.talker.sr_out
         self._asr = Recognizer(config.asr_dir)
 

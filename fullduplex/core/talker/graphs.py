@@ -26,18 +26,24 @@ class _Replay:
         return self.outputs
 
 
+def move_padding_to_host(codec):
+    """Spare F.pad a device sync per convolution. Returns the replaced buffers."""
+    original = []
+    for layer in codec.modules():
+        if type(layer).__name__ == "CausalConv1dNorm":
+            for name in ("padding_total", "kernel_size", "stride"):
+                value = getattr(layer, name)
+                if isinstance(value, torch.Tensor) and value.device.type != "cpu":
+                    original.append((layer, name, value))
+                    setattr(layer, name, value.cpu())
+    return original
+
+
 @contextmanager
 def _host_padding(decoder):
     """Padding sizes passed to F.pad must be readable without a device sync during capture."""
-    original = []
+    original = move_padding_to_host(decoder)
     try:
-        for layer in decoder.modules():
-            if type(layer).__name__ == "CausalConv1dNorm":
-                for name in ("padding_total", "kernel_size", "stride"):
-                    value = getattr(layer, name)
-                    if isinstance(value, torch.Tensor) and value.is_cuda:
-                        original.append((layer, name, value))
-                        setattr(layer, name, value.cpu())
         yield
     finally:
         for layer, name, value in original:

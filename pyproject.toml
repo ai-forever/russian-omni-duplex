@@ -8,22 +8,23 @@ version = "0.1.0.dev0"
 description = "Streaming voice inference with a multimodal language model"
 readme = "README.md"
 license-files = ["LICENSE"]
-requires-python = ">=3.11"
+requires-python = ">=3.11,<3.15"
 dependencies = [
   "huggingface-hub>=1.0,<2", "httpx>=0.27",
   "numpy>=1.26,<2.3", "omegaconf", "requests", "soundfile", "soxr",
   "torch==2.11.0", "torchaudio==2.11.0", "transformers==5.14.1", "jsonschema",
   "nemo-toolkit[asr]==3.0.0", "peft==0.18.0", "packaging",
-  "sentencepiece", "safetensors", "tqdm", "onnxruntime>=1.23.2", "tokenizers>=0.22.2"
+  "sentencepiece", "safetensors", "tqdm", "onnxruntime>=1.23.2", "tokenizers>=0.22.2",
+  "mlx; sys_platform == 'darwin'"
 ]
 
 [project.scripts]
 fullduplex = "fullduplex.serve.__main__:main"
 
 [project.optional-dependencies]
-local = ["vllm==0.25.1"]
+local = ["vllm==0.25.1; sys_platform == 'linux' and python_full_version < '3.14'"]
 serve = ["aiohttp>=3.10", "pillow", "sympy", "pydantic>=2"]
-int8 = ["triton"]
+int8 = ["triton; sys_platform == 'linux'"]
 
 [tool.setuptools]
 include-package-data = false
@@ -45,7 +46,10 @@ line-length = 100
 
 [tool.uv]
 default-groups = ["demo"]
-environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+environments = [
+  "sys_platform == 'linux' and platform_machine == 'x86_64'",
+  "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
 
 [dependency-groups]
 demo = ["fullduplex[serve,int8]"]

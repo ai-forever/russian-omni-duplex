@@ -1,6 +1,7 @@
 """Resolve the selected inference files before starting any model processes."""
 
 import os
+import sys
 from pathlib import Path
 from typing import TYPE_CHECKING
 
@@ -70,6 +71,8 @@ def prepare_assets(config: "Config", *, offline=False, voices: Path | None = Non
     offline = offline or os.getenv("HF_HUB_OFFLINE", "").upper() in {"1", "ON", "YES", "TRUE"}
     if config.precision not in TALKER_WEIGHTS:
         raise ValueError(f"Unsupported Talker precision: {config.precision}")
+    if config.precision == "int8" and sys.platform == "darwin":
+        raise ValueError("INT8 Talker weights require an NVIDIA GPU. Use bf16.")
     for label, path in (
         ("model config", config.model_config),
         ("checkpoint", config.checkpoint),
