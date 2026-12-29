@@ -15,6 +15,7 @@ import torch.nn.functional as F
 from omegaconf import OmegaConf
 
 from .checkpoint import load_config, restore_weights
+from .graphs import move_padding_to_host
 
 # Input energy uses 16 bins and a separate embedding for missing audio.
 N_BINS, DB_FLOOR, DB_STEP = 16, -80.0, 5.0
@@ -69,6 +70,7 @@ class Talker:
         if device.type != "cuda":
             # NeMo's fp32_precision() casts bf16 weights only on CUDA.
             m.audio_codec.float()
+            move_padding_to_host(m.audio_codec)
         m.eval()
         m.perception.preprocessor.featurizer.dither = 0.0
         m.perception.preprocessor.featurizer.pad_to = 0
