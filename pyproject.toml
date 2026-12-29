@@ -21,9 +21,9 @@ dependencies = [
 fullduplex = "fullduplex.serve.__main__:main"
 
 [project.optional-dependencies]
-local = ["vllm==0.25.1"]
+local = ["vllm==0.25.1; sys_platform == 'linux' and python_full_version < '3.14'"]
 serve = ["aiohttp>=3.10", "pillow", "sympy", "pydantic>=2"]
-int8 = ["triton"]
+int8 = ["triton; sys_platform == 'linux'"]
 
 [tool.setuptools]
 include-package-data = false
@@ -45,7 +45,10 @@ line-length = 100
 
 [tool.uv]
 default-groups = ["demo"]
-environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+environments = [
+  "sys_platform == 'linux' and platform_machine == 'x86_64'",
+  "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
 
 [dependency-groups]
 demo = ["fullduplex[serve,int8]"]
