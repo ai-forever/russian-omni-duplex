@@ -45,7 +45,7 @@ class Config:
 
 
 class Runtime(AbstractContextManager):
-    """One CUDA model and one CPU ASR process. Open conversations sequentially."""
+    """One GPU model and one CPU ASR process. Open conversations sequentially."""
 
     def __init__(self, config: Config):
         self._voice_dir = prepare_assets(config)
@@ -54,7 +54,8 @@ class Runtime(AbstractContextManager):
         self._session = None
         self._vision = VisionIntent(config.vision_dir) if config.supports_video else None
         self.talker = Talker(config.model_config, config.checkpoint, codec=config.codec)
-        self._graphs = DecodeGraphs() if config.cuda_graphs else None
+        use_graphs = config.cuda_graphs and self.talker.device.type == "cuda"
+        self._graphs = DecodeGraphs() if use_graphs else None
         self.output_rate = self.talker.sr_out
         self._asr = Recognizer(config.asr_dir)
 
